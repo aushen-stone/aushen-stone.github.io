@@ -1490,3 +1490,9 @@ Last updated: 2026-07-29
 - Admin saves refuse to overwrite rows changed after the editor was opened.
 - Added the hourly read-only application photo monitor workflow with issue/email
   alerts (`scripts/monitor-application-photos.mjs`, unit-tested).
+
+## Google Search Console verification tag (2026-12-14)
+
+- Added `verification.google` to the root `metadata` in `src/app/layout.tsx`, so every exported page (including the home page) renders `<meta name="google-site-verification" content="LY9DmPxQsd5JfVrkSNhIxjrDs31X8dGfkpFSA3yJ0RM" />` in `<head>`.
+- Requested by Traffic Radius (SEO agency) to verify their Search Console access. Keep the tag in place, or their verification lapses.
+- The older file-based verification `public/googlece4432dbf177d5bb.html` is unrelated and stays.
