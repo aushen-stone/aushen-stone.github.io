@@ -29,6 +29,10 @@ export const metadata: Metadata = {
     title: `${SITE_NAME} | Natural Stone Supplier in Melbourne`,
     description: DEFAULT_DESCRIPTION,
   },
+  verification: {
+    // Google Search Console ownership for Traffic Radius (SEO agency).
+    google: "LY9DmPxQsd5JfVrkSNhIxjrDs31X8dGfkpFSA3yJ0RM",
+  },
 };
 
 export default function RootLayout({
