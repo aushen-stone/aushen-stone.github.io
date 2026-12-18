@@ -73,6 +73,19 @@ export function Footer() {
                 {CONTACT_INFO.email}
               </a>
             </p>
+            <div className="mt-6">
+              <p className="text-[11px] uppercase tracking-[0.16em] text-white/40 mb-2">
+                Open Hours
+              </p>
+              <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1">
+                {CONTACT_INFO.openingHours.map(({ days, hours }) => (
+                  <div key={days} className="contents">
+                    <dt>{days}</dt>
+                    <dd>{hours}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
           </div>
         </motion.div>
 
