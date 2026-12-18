@@ -12,6 +12,7 @@ import {
 } from "@/types/cart";
 import { PRODUCT_CONTACT_HANDOFF_KEY } from "@/types/productNavigation";
 import { CONTACT_INFO } from "@/data/contact";
+import { HolidayHoursNotice } from "@/app/components/HolidayHoursNotice";
 import {
   isContactEndpointConfigured,
   pushContactConversionEvent,
@@ -409,6 +410,7 @@ export default function ContactPage() {
                       <Clock size={18} />
                       <span className="text-xs font-bold uppercase tracking-widest">Open Hours</span>
                    </div>
+                   <HolidayHoursNotice tone="light" />
                    <p className="text-sm text-gray-600 leading-loose">
                      {CONTACT_INFO.openingHours.map(({ days, hours }) => (
                        <span key={days} className="block">

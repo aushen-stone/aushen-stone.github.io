@@ -1501,3 +1501,9 @@ Last updated: 2026-07-29
 
 - Opening hours now live in `CONTACT_INFO.openingHours` (`src/data/contact.ts`) and are rendered both on the Contact page ("Open Hours") and in the site footer under the address/phone/email block.
 - Change hours in that one place; also update the Google Business Profile, which Google Search uses for displayed hours.
+
+## Christmas holiday hours notice (2026-12-18)
+
+- `CONTACT_INFO.holidayHours` (`src/data/contact.ts`) holds a temporary notice (title, lines, `showUntil`). `HolidayHoursNotice` renders it above the regular hours on the Contact page and in the footer.
+- The notice is client-rendered only (`useSyncExternalStore`, server snapshot `false`), so the static HTML never contains it, and it hides itself after `showUntil` in Melbourne time (`src/lib/holidayHours.ts`, covered by `tests/holidayHours.test.ts`). No redeploy is needed when it expires.
+- 2026/27: 23 Dec 8:30am-11:00am; closed 24 Dec 2026 - 10 Jan 2027; normal hours from 11 Jan 2027 (`showUntil: "2027-01-10"`). For the next holiday, edit `HOLIDAY_HOURS`; set it to `null` to remove.

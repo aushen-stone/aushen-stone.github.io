@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowUpRight, Instagram, Facebook, Linkedin, Twitter } from "lucide-react";
 import { motion, type Variants } from "framer-motion";
 import { CONTACT_INFO } from "@/data/contact";
+import { HolidayHoursNotice } from "./HolidayHoursNotice";
 
 export function Footer() {
   // Footer 元素专用的微动效果
@@ -77,6 +78,7 @@ export function Footer() {
               <p className="text-[11px] uppercase tracking-[0.16em] text-white/40 mb-2">
                 Open Hours
               </p>
+              <HolidayHoursNotice tone="dark" />
               <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1">
                 {CONTACT_INFO.openingHours.map(({ days, hours }) => (
                   <div key={days} className="contents">
