@@ -11,4 +11,9 @@ export const CONTACT_INFO = {
     "https://www.google.com/maps/dir/?api=1&destination=16a%2F347+Bay+Rd%2C+Cheltenham+VIC+3192",
   careersMailto:
     "mailto:info@aushenstone.com.au?subject=Careers%20at%20Aushen",
+  openingHours: [
+    { days: "Mon - Fri", hours: "8:30am - 4:30pm" },
+    { days: "Sat", hours: "10:00am - 3:00pm" },
+    { days: "Sun", hours: "Closed" },
+  ],
 } as const;

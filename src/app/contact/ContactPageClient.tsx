@@ -410,9 +410,11 @@ export default function ContactPage() {
                       <span className="text-xs font-bold uppercase tracking-widest">Open Hours</span>
                    </div>
                    <p className="text-sm text-gray-600 leading-loose">
-                     Mon - Fri: 8:30am - 4:30pm<br/>
-                     Sat: 10:00am - 3:00pm<br/>
-                     Sun: Closed
+                     {CONTACT_INFO.openingHours.map(({ days, hours }) => (
+                       <span key={days} className="block">
+                         {days}: {hours}
+                       </span>
+                     ))}
                    </p>
                 </div>
 

@@ -1496,3 +1496,8 @@ Last updated: 2026-07-29
 - Added `verification.google` to the root `metadata` in `src/app/layout.tsx`, so every exported page (including the home page) renders `<meta name="google-site-verification" content="LY9DmPxQsd5JfVrkSNhIxjrDs31X8dGfkpFSA3yJ0RM" />` in `<head>`.
 - Requested by Traffic Radius (SEO agency) to verify their Search Console access. Keep the tag in place, or their verification lapses.
 - The older file-based verification `public/googlece4432dbf177d5bb.html` is unrelated and stays.
+
+## Footer opening hours (2026-12-18)
+
+- Opening hours now live in `CONTACT_INFO.openingHours` (`src/data/contact.ts`) and are rendered both on the Contact page ("Open Hours") and in the site footer under the address/phone/email block.
+- Change hours in that one place; also update the Google Business Profile, which Google Search uses for displayed hours.
